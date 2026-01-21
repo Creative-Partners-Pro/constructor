@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMM Hub - Редактор</title>
+    <!-- GrapesJS Core CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/grapesjs/dist/css/grapes.min.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <!-- Custom Editor Styles -->
+    <link rel="stylesheet" href="css/editor.css">
+</head>
+<body>
+
+    <!-- Main container for the editor interface -->
+    <div class="main-container">
+        <!-- Sidebar for blocks and other tools -->
+        <div id="blocks-container" class="sidebar"></div>
+        <!-- The main GrapesJS editor canvas will be rendered here -->
+        <div id="gjs"></div>
+    </div>
+
+    <!-- External Libraries -->
+    <script src="https://unpkg.com/grapesjs"></script>
+    <script src="https://unpkg.com/jszip/dist/jszip.min.js"></script>
+    <script src="https://unpkg.com/file-saver/dist/FileSaver.min.js"></script>
+
+    <!-- Application Logic -->
+    <script src="js/editor.js"></script>
+
+</body>
+</html>

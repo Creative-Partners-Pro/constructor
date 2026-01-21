@@ -1,0 +1,61 @@
+{
+    "title": "Название Вашего Мероприятия",
+    "description": "Краткое описание или слоган мероприятия.",
+    "poster_url": "img/event-poster.jpg",
+    "info_hub_details": "Здесь вы можете разместить подробную информацию о событии, дресс-коде, правилах и т.д.",
+
+    "participants": [
+        {
+            "name": "Имя Артиста",
+            "photo_url": "img/artist.jpg",
+            "social_links": [
+                { "network": "instagram", "url": "#" },
+                { "network": "telegram", "url": "#" }
+            ]
+        },
+        {
+            "name": "Имя Организатора",
+            "photo_url": "img/organizer.jpg",
+            "social_links": [
+                { "network": "whatsapp", "url": "#" },
+                { "network": "facebook", "url": "#" }
+            ]
+        }
+    ],
+
+    "location": {
+        "name": "Название Заведения",
+        "details": "Дополнительная информация о месте, например, как добраться.",
+        "photo_url": "img/location.jpg"
+    },
+
+    "digital_menu": {
+        "kitchen": [
+            {
+                "name": "Название Блюда 1",
+                "description": "Состав или краткое описание.",
+                "price": "1200 RUB",
+                "photo_url": "img/menu-item-1.jpg"
+            },
+            {
+                "name": "Название Блюда 2",
+                "description": "Состав или краткое описание.",
+                "price": "950 RUB",
+                "photo_url": "img/menu-item-2.jpg"
+            }
+        ],
+        "bar": [
+            {
+                "name": "Название Напитка 1",
+                "description": "Состав или краткое описание.",
+                "price": "800 RUB",
+                "photo_url": "img/menu-item-1.jpg"
+            }
+        ]
+    },
+
+    "smm_integration": [
+        { "network": "telegram_channel", "url": "#", "text": "Наш Канал" },
+        { "network": "whatsapp_chat", "url": "#", "text": "Чат в WhatsApp" }
+    ]
+}
